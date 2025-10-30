@@ -1,0 +1,12 @@
+EPOCHS        = 250
+EVAL_INTERVAL = 100
+EVAL_ITERS    = 10
+ROUNDING      = 3
+LEARNING_RATE = 1e-4
+BATCH_SIZE    = 64
+BLOCK_SIZE    = 256
+SEED          = 1337
+N_EMBD        = 384
+DROPOUT       = 0.2
+N_LAYER       = 6
+N_HEAD        = 6
